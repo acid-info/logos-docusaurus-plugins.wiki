@@ -170,7 +170,7 @@ Alternatively, you can add the `about` plugin configuration to the Logos Docusau
 This plugin is your ally when you want to create various types of web pages. It's an excellent choice when you need to craft landing pages that provide a captivating introduction to your project or serve as entry points for your audience.
 
 #### Adding a Landing Page
-If you're using one of your templates, you can add a landing page simply by creating an `index.mdx` file in the `src/pages/` directory. Learn how to use our mdx components on your landing page [here](./content-enhancement.md#use-mdx-components).
+If you're using one of your templates, you can add a landing page simply by creating an `index.mdx` file in the `src/pages/` directory. Learn how to use our mdx components on your landing page [here](./content-enhancement#use-mdx-components).
 
 ### Blog Plugin
 If you plan to share articles, stories, and updates with your audience, the Blog Plugin is the way to go. It provides a structured platform for creating engaging blog posts, making it easy to keep your website fresh, dynamic, and up-to-date.
