@@ -1,3 +1,7 @@
+---
+title: Content Enhancement
+---
+
 # Content Enhancement
 
 ## MDX Components
