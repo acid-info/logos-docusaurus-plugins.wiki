@@ -5,6 +5,8 @@ This wiki is your comprehensive resource for tutorials, guides, and best practic
 
 Explore the sections below to access detailed guides and resources:
 
+- [Quick Start](./quick-start): Create your first website using Logos theme.
+
 - [Website Configuration](./website-configuration): Learn how to set up and configure your website, including business unit customization to align your site with your branding guidelines.
 
 - [Theme Customization](./theme-customization): Customize the Logos theme to fit your specific needs, including configuring your website's navigation bar and footer links.
